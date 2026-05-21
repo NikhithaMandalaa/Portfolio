@@ -484,8 +484,8 @@ form.addEventListener("submit", function (event) {
 
   if (valid) {
     btn.value = "Sending...";
-    const serviceID = "service_ptd7n7f";
-    const templateID = "template_usmo7nv";
+    const serviceID = "service_r6n5vyj";
+    const templateID = "template_5atmgk5";
 
     emailjs.sendForm(serviceID, templateID, form).then(
       () => {
